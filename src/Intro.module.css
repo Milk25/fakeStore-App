@@ -1,0 +1,50 @@
+.button {
+  background-color: #2b107b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 0px 0px 0px 898px;
+  display: flex;
+  border-radius: 12px;
+  background-image: url({ProductList});
+
+}
+
+.button:hover {
+  background-color: #b33900;
+}
+
+.h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1rem;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: 0px 0px 0px 598px;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.container {
+  /* background-color: #b33600; */
+  /* display: flex; */
+  justify-content: center;
+  /* box-sizing: border-box; */
+}
+
+img {
+  height: 200px;
+  width: 200px;
+}
+
+
+/* Start */
+
+
+.header {
+  font-size: 95px;
+} 
